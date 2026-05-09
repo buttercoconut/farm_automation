@@ -1,0 +1,7 @@
+# requirements.txt
+fastapi
+uvicorn[standard]
+sqlalchemy
+asyncpg
+pydantic
+# Optional: paho-mqtt, pymodbus
